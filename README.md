@@ -1,6 +1,6 @@
 # David Zhou · Data Analyst
 
-[Analytics home](https://haichuanzhou.com/) · [AI Engineering](https://haichuanzhou.com/engineering/) · [Résumé](https://haichuanzhou.com/David_Zhou_Data_Analyst.pdf)
+[Analytics home](https://david-zhou.com/) · [AI Engineering](https://david-zhou.com/engineering/) · [Résumé](https://david-zhou.com/David_Zhou_Data_Analyst.pdf)
 
 ## Interactive projects
 
@@ -8,12 +8,12 @@ The analytics homepage runs in the browser using HTML, CSS, ES modules and aggre
 The charts, tables and CSV exports read from the same project summaries. No API key, database
 connection or hosted workbook is needed to explore them.
 
-- [Credit risk](https://haichuanzhou.com/#credit-risk) compares six payment windows and four
+- [Credit risk](https://david-zhou.com/#credit-risk) compares six payment windows and four
   credit limit bands. [PostgreSQL and Tableau project](https://github.com/LovRanRan/credit-card-risk-analytics).
-- [Customer segmentation](https://haichuanzhou.com/#customer-segmentation) compares sales
+- [Customer segmentation](https://david-zhou.com/#customer-segmentation) compares sales
   and purchasing behavior. Customer counts and sales were reconstructed from the rounded
   cluster means in the [retail notebook](https://github.com/LovRanRan/behavioral-customer-intelligence/blob/main/notebooks/01_data_cleaning.ipynb).
-- [AI performance](https://haichuanzhou.com/#ai-performance) compares matched coding tasks
+- [AI performance](https://david-zhou.com/#ai-performance) compares matched coding tasks
   and uses completed responses for timing and quality. [Benchmark results](https://github.com/LovRanRan/agent-eval-harness/tree/main/report/full_v1).
 
 Source references and aggregate inputs live in `assets/da/data/projects.mjs`.

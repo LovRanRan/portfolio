@@ -7,8 +7,8 @@ export const KNOWLEDGE = `
 
 David Zhou is a data analyst in Los Angeles interested in credit risk, customer behavior
 and product analytics. His engineering work focuses on building and evaluating AI agents.
-His analytics projects are at https://haichuanzhou.com/ and his engineering projects are at
-https://haichuanzhou.com/engineering/. His résumé is at https://haichuanzhou.com/David_Zhou_Data_Analyst.pdf.
+His analytics projects are at https://david-zhou.com/ and his engineering projects are at
+https://david-zhou.com/engineering/. His résumé is at https://david-zhou.com/David_Zhou_Data_Analyst.pdf.
 His email is davidzhou0716@gmail.com, his GitHub is https://github.com/LovRanRan and his
 LinkedIn is https://www.linkedin.com/in/david-zhou-b0a479298/.
 
@@ -22,12 +22,12 @@ Fullstack Chatbot & AI Stylist Intern at fAIshion.AI, analyzing AI tool usage an
 automating product data checks.
 
 David's interactive analytics projects are available from the home page.
-- https://haichuanzhou.com/#credit-risk compares six lookback windows for 30,000 cardholders
+- https://david-zhou.com/#credit-risk compares six lookback windows for 30,000 cardholders
   in Taiwan in 2005. A four-month window flagged 7,409 clients and covered 3,682 of 6,636
   next-month defaults. David used PostgreSQL and Tableau.
-- https://haichuanzhou.com/#customer-segmentation compares four retail segments. The highest
+- https://david-zhou.com/#customer-segmentation compares four retail segments. The highest
   frequency group made up 16% of 4,338 customers and about 64% of gross sales excluding returns.
-- https://haichuanzhou.com/#ai-performance compares Wayfinder with a ReAct baseline on 40
+- https://david-zhou.com/#ai-performance compares Wayfinder with a ReAct baseline on 40
   matched tasks. All six ReAct failures were in bug localization. Completed-answer mean factual
   scores were 0.482 for Wayfinder and 0.702 for ReAct.
 
@@ -208,15 +208,15 @@ engineer actually reads a new codebase.
 # Writing (on this site)
 
 - "The timeout wasn't the bug"
-  (https://haichuanzhou.com/writing/the-timeout-was-not-the-bug.html) — production
+  (https://david-zhou.com/writing/the-timeout-was-not-the-bug.html) — production
   postmortem: deployed wayfinder symbol questions all timed out because mcp-ast-explorer
   rebuilt its CST index on every tool call; a fingerprint-invalidated index cache
   (v0.2.0) took grounded runs from ~49s to 5.2s, verified against production runs.
 - "My eval framework accused my agent of hallucinating. The bug was in the judge."
-  (https://haichuanzhou.com/writing/the-judge-had-a-bug.html) — the citation resolver
+  (https://david-zhou.com/writing/the-judge-had-a-bug.html) — the citation resolver
   postmortem and the run/score split payoff.
 - "Onboarding copilots shouldn't sound confident before they're grounded"
-  (https://haichuanzhou.com/writing/wayfinder.html) — wayfinder design write-up.
+  (https://david-zhou.com/writing/wayfinder.html) — wayfinder design write-up.
 Point visitors to these when they want the deeper story.
 
 # Other projects (mention briefly if asked)

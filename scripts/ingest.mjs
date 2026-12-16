@@ -15,7 +15,7 @@ import { fileURLToPath } from "node:url";
 import { createHash } from "node:crypto";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
-const INGEST_URL = process.env.INGEST_URL || "https://haichuanzhou.com";
+const INGEST_URL = process.env.INGEST_URL || "https://david-zhou.com";
 const INGEST_TOKEN = process.env.INGEST_TOKEN;
 if (!INGEST_TOKEN) {
   console.error("INGEST_TOKEN env var is required");
