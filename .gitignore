@@ -4,3 +4,4 @@ node_modules/
 .dev.vars
 .ingest-token
 .wayfinder-demo-password
+/public/

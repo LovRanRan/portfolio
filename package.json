@@ -2,8 +2,10 @@
   "name": "portfolio",
   "private": true,
   "scripts": {
-    "dev": "wrangler pages dev . --port 8788",
-    "deploy": "wrangler pages deploy ."
+    "build": "node scripts/build-public.mjs",
+    "dev": "npm run build && wrangler pages dev public --port 8788",
+    "deploy": "npm run build && wrangler pages deploy public",
+    "test": "node --test scripts/analytics.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest"

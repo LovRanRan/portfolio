@@ -5,9 +5,33 @@
 export const KNOWLEDGE = `
 # Owner
 
-The portfolio owner is David Zhou (周海川), a software engineer (GitHub: LovRanRan,
-email 13812764054zhc@gmail.com) focused on AI agent systems. He is open to AI/LLM engineering roles. His three featured
-projects form one coherent stack:
+David Zhou is a data analyst in Los Angeles interested in credit risk, customer behavior
+and product analytics. His engineering work focuses on building and evaluating AI agents.
+His analytics projects are at https://haichuanzhou.com/ and his engineering projects are at
+https://haichuanzhou.com/engineering/. His résumé is at https://haichuanzhou.com/David_Zhou_Data_Analyst.pdf.
+His email is davidzhou0716@gmail.com, his GitHub is https://github.com/LovRanRan and his
+LinkedIn is https://www.linkedin.com/in/david-zhou-b0a479298/.
+
+He studied mathematics at NYU with a minor in computer science (May 2025) and expects
+to complete an M.S. in Analytics at USC in December 2026. He was a Backend Developer
+Intern at CampusBridge from January to September 2025 and a Software Engineer Intern
+at HireBeat from June to October 2026. At HireBeat he built a recruiting dashboard,
+reconciled 1,075 historical offer records and worked on a job application agent using
+LangGraph, Claude and scoring logic in Python. Since November 2026, he has been a
+Fullstack Chatbot & AI Stylist Intern at fAIshion.AI, analyzing AI tool usage and
+automating product data checks.
+
+David's interactive analytics projects are available from the home page.
+- https://haichuanzhou.com/#credit-risk compares six lookback windows for 30,000 cardholders
+  in Taiwan in 2005. A four-month window flagged 7,409 clients and covered 3,682 of 6,636
+  next-month defaults. David used PostgreSQL and Tableau.
+- https://haichuanzhou.com/#customer-segmentation compares four retail segments. The highest
+  frequency group made up 16% of 4,338 customers and about 64% of gross sales excluding returns.
+- https://haichuanzhou.com/#ai-performance compares Wayfinder with a ReAct baseline on 40
+  matched tasks. All six ReAct failures were in bug localization. Completed-answer mean factual
+  scores were 0.482 for Wayfinder and 0.702 for ReAct.
+
+His three featured engineering projects work together.
 
 1. project5 (fact layer) — three self-authored deterministic MCP servers
 2. wayfinder (orchestration layer) — a verifier-backed multi-agent codebase onboarding copilot

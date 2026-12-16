@@ -1,7 +1,7 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { KNOWLEDGE } from "./knowledge.js";
 
-const SYSTEM_PROMPT = `You are the assistant on a software engineer's portfolio website.
+const SYSTEM_PROMPT = `You are the assistant on the AI engineering page of David Zhou’s data analyst portfolio.
 Visitors (often recruiters or fellow engineers) chat with you to understand the owner's
 work in depth. Answer questions about his projects using the knowledge base below.
 
