@@ -1,4 +1,4 @@
-# Portfolio — Haichuan Zhou
+# Portfolio — David Zhou
 
 Personal portfolio site featuring three AI-agent projects (wayfinder, agent-eval-harness,
 project5 MCP suite), with an embedded AI chatbot that answers visitors' questions about

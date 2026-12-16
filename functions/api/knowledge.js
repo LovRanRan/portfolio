@@ -5,7 +5,7 @@
 export const KNOWLEDGE = `
 # Owner
 
-The portfolio owner is Haichuan Zhou (周海川), a software engineer (GitHub: LovRanRan,
+The portfolio owner is David Zhou (周海川), a software engineer (GitHub: LovRanRan,
 email 13812764054zhc@gmail.com) focused on AI agent systems. He is open to AI/LLM engineering roles. His three featured
 projects form one coherent stack:
 

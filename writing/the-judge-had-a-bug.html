@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My eval framework accused my agent of hallucinating. The bug was in the judge. — Haichuan Zhou</title>
+<title>My eval framework accused my agent of hallucinating. The bug was in the judge. — David Zhou</title>
 <meta name="description" content="A citation-grounding resolver bug scored real code references as hallucinations — and why the run/score split made the fix free.">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <meta property="og:type" content="article">
@@ -20,7 +20,7 @@
 <article>
   <div class="kicker">agent-eval-harness · postmortem</div>
   <h1>My eval framework accused my agent of hallucinating. The bug was in the judge.</h1>
-  <div class="meta">Haichuan Zhou · June 2026 · <a href="https://github.com/LovRanRan/agent-eval-harness">source on GitHub</a></div>
+  <div class="meta">David Zhou · June 2026 · <a href="https://github.com/LovRanRan/agent-eval-harness">source on GitHub</a></div>
 
   <p>I built <a href="https://github.com/LovRanRan/agent-eval-harness">agent-eval-harness</a> to answer a question most agent projects never ask out loud: <em>does the multi-agent architecture actually beat a simpler baseline, measured honestly?</em> It benchmarks my <a href="wayfinder.html">wayfinder</a> Supervisor against a single-agent ReAct loop — same model, same five MCP tools, 40 tasks across 10 Python OSS repos — so the comparison isolates orchestration, not tooling.</p>
 

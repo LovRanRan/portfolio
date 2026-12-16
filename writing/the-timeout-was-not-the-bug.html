@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The timeout wasn't the bug — Haichuan Zhou</title>
+<title>The timeout wasn't the bug — David Zhou</title>
 <meta name="description" content="A production postmortem: why every symbol question on my deployed agent timed out, and how a CST index cache took grounded runs from ~49s to 5.2s.">
 <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 <meta property="og:type" content="article">
@@ -20,7 +20,7 @@
 <article>
   <div class="kicker">wayfinder · production postmortem</div>
   <h1>The timeout wasn't the bug</h1>
-  <div class="meta">Haichuan Zhou · July 2026 · <a href="https://github.com/LovRanRan/mcp-ast-explorer">mcp-ast-explorer</a> · <a href="https://github.com/LovRanRan/wayfinder">wayfinder</a></div>
+  <div class="meta">David Zhou · July 2026 · <a href="https://github.com/LovRanRan/mcp-ast-explorer">mcp-ast-explorer</a> · <a href="https://github.com/LovRanRan/wayfinder">wayfinder</a></div>
 
   <p>While putting a screenshot of <a href="wayfinder.html">wayfinder</a>'s deployed instance on this site, I noticed something embarrassing: every symbol question — the exact query type the system is built to answer with verified, file-and-line evidence — came back with <strong>zero verified claims</strong>. The answers were honest about it ("I can't verify where this is defined from the evidence in this packet"), which is the product working as designed. But the evidence should have been there.</p>
 
